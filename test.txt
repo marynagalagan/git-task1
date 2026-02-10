@@ -1,0 +1,7 @@
+Popular Relational Databases
+Oracle Database: Enterprise-level, highly scalable.
+MySQL: Most popular open-source, widely used for web applications.
+PostgreSQL: Advanced, open-source with robust feature set.
+Microsoft SQL Server: Widely used in enterprise environments.
+SQLite: Lightweight, file-based database for edge/mobile.
+MariaDB: Open-source fork of MySQL. 
